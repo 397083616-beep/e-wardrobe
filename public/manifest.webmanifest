@@ -1,0 +1,19 @@
+{
+  "name": "电子衣橱",
+  "short_name": "电子衣橱",
+  "description": "拍照/链接录入衣服，3D 虚拟人物试穿，按场景推荐搭配并一键购买",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f2f2",
+  "theme_color": "#f2f2f2",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
